@@ -1,6 +1,9 @@
 public class ReverseLetters {
 
     public static String reverseLetter(String s) {
+        if (s == null) {
+            return "";
+        }
         char[] charsArr = s.toCharArray();
         int left = 0;
         int right = charsArr.length - 1;
